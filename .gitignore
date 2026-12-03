@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+Tent_glb (1).zip
+Instruction & reference link (1).pdf
