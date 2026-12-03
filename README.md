@@ -5,7 +5,7 @@
 An interactive **React + TypeScript + Three.js** 2D/3D product configurator inspired by the [MVP Visuals 10x10 Custom Canopy Tent](https://mvpvisuals.com/products/10x10-custom-canopy-tent) experience and powered by all three provided 3D GLB models (`5'×5'`, `6.5'×6.5'`, `8'×8'`).
 
 - **Repository:** `https://github.com/vivekbeast/virtual3d` (Branch: `major`)
-- **Live Demo:** `[Add deployed Vercel / Netlify URL after running npx vercel --prod]`
+- **Live Demo:** `https://virtual3d-assesment.vercel.app/`
 
 ---
 
